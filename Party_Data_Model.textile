@@ -6,7 +6,7 @@
 "partyId" : "shubham2022",
 "partyTypeId" : "PERSON"
 }
-insert into party (party_Id,party_Type_ID) values('shubham2022','PERSON')
+Query- insert into party (party_Id,party_Type_ID) values('shubham2022','PERSON')
 
 
 "Person":
