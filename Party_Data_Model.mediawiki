@@ -1,6 +1,4 @@
 
-![Screenshot from 2022-04-18 00-11-25](https://user-images.githubusercontent.com/92351942/163728053-91690ff3-a823-4616-bde2-1c45aaf833bf.png)
-
 ***
 "Party":
 {
@@ -188,3 +186,6 @@ Query- insert into Party_Contact_Mech(party_Id,contact_Mech_Id,from_Date) values
 Query- insert into Party_Contact_Mech_Purpose(party_Id,contact_Mech_Id,contact_Mech_Purpose_Type_Id,from_Date)
 values('shubham2022','PHONE2022','PHONE_WORK','2022-04-10 00:00:00.000')
 	
+
+***
+
