@@ -1,6 +1,5 @@
 
 ***
-JSON
 "Party":
 {
 "partyId" : "shubham2022",
